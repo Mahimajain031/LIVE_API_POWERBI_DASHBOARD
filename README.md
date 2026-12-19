@@ -28,12 +28,11 @@ The report uses a navy-and-teal visual theme.
 LIVE_API_POWERBI_DASHBOARD/
 ├── README.md
 ├── Weather API Dashboard.pbix
-├── documentation/
-│   ├── Project_Overview.md
-│   ├── Data_Source_and_API.md
-│   └── DAX_Measures.md
-└── screenshots/
-    └── README.md
+├── weather-dashboard.png
+└── documentation/
+    ├── Project_Overview.md
+    ├── Data_Source_and_API.md
+    └── DAX_Measures.md
 ```
 
 The `screenshots/` folder is a place to add genuine screenshots of the finished report.
