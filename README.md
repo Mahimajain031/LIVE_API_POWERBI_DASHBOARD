@@ -59,7 +59,7 @@ The original API provider and exact endpoint configuration have not been confirm
 
 ![Weather Dashboard](weather-dashboard.png)
 
-This screenshot provides a preview of the interactive Weather Analytics Dashboard built using Power BI.
+This provides a preview of the interactive Weather Analytics Dashboard built using Power BI.
 
 ## Notes
 
