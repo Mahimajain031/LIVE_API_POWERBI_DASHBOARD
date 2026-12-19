@@ -56,13 +56,11 @@ The original API provider and exact endpoint configuration have not been confirm
 - [Data source and API notes](documentation/Data_Source_and_API.md)
 - [DAX measures](documentation/DAX_Measures.md)
 
-## Screenshots
+## Dashboard Preview
 
-Screenshots are not included yet. Add clear, genuine screenshots of the report to the `screenshots/` folder, then embed them here. For example:
+![Weather Dashboard](weather-dashboard.png)
 
-```md
-![Dashboard overview](screenshots/dashboard-overview.png)
-```
+This screenshot provides a preview of the interactive Weather Analytics Dashboard built using Power BI.
 
 ## Notes
 
